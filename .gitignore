@@ -1,0 +1,19 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Raw unoptimized source frames (web-optimized frames are in public/frames/)
+bhumi animation_000/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS Artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
